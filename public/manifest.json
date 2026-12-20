@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "VoxPilot — Voice Phone Control",
+  "short_name": "VoxPilot",
+  "description": "Control calls, messages, device settings, and custom routines in Hindi and English.",
+  "start_url": "/?listen=1",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F6F7F9",
+  "theme_color": "#1D4ED8",
+  "shortcuts": [
+    {
+      "name": "Start Listening",
+      "short_name": "Listen",
+      "url": "/?listen=1",
+      "description": "Open VoxPilot with microphone listening active"
+    },
+    {
+      "name": "Open Phone & SMS",
+      "short_name": "Phone",
+      "url": "/?cmd=open+phone+app",
+      "description": "Open Phone app instantly"
+    },
+    {
+      "name": "Read Messages",
+      "short_name": "Messages",
+      "url": "/?cmd=read+my+messages",
+      "description": "Read unread messages aloud"
+    }
+  ]
+}
